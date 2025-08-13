@@ -1,0 +1,32 @@
+{
+  "name": "ghana-post-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Ghana Post GPS address conversion",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ghana-post-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "test": "echo 'Testing MCP server...' && echo '{\"jsonrpc\": \"2.0\", \"id\": 1, \"method\": \"tools/list\", \"params\": {}}' | node dist/index.js",
+    "test-lookup": "echo '{\"jsonrpc\": \"2.0\", \"id\": 1, \"method\": \"tools/call\", \"params\": {\"name\": \"lookup_gps_address\", \"arguments\": {\"gps_code\": \"GA-554-3608\"}}}' | node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["mcp", "ghana", "gps", "coordinates", "ghana-post"],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

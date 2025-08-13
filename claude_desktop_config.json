@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ghana-post-gps": {
+      "command": "node",
+      "args": ["C:\\Users\\FRANKO\\OneDrive\\Desktop\\ghana-post-mcp\\dist\\index.js"],
+      "env": {}
+    }
+  }
+}
